@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price,supplier
+P001,Wireless Headphones,Electronics,79.99,AudioTech Inc
+P002,Running Shoes,Footwear,59.99,StepRight Co
+P003,Yoga Mat,Sports,24.99,FlexFit
+P004,Coffee Maker,Appliances,49.99,BrewMaster
+P005,Backpack,Accessories,39.99,TravelPro
+P006,Bluetooth Speaker,Electronics,34.99,SoundWave
+P007,Water Bottle,Sports,14.99,HydraGear
+P008,Desk Lamp,Home,22.99,LightHouse
+P009,Notebook Set,Stationery,9.99,WriteOn
+P010,Sunglasses,Accessories,29.99,VisionStyle
+P011,Smart Watch,Electronics,149.99,TechWrist
+P012,Cooking Pan Set,Home,64.99,ChefPro
+P013,Resistance Bands,Sports,19.99,FlexFit
+P014,Portable Charger,Electronics,24.99,PowerUp
+P015,Denim Jacket,Clothing,54.99,UrbanWear
+P016,Scented Candles,Home,12.99,AromaBliss
+P017,Trail Mix Snack,Food,6.99,NutriSnack
+P018,Protein Powder,Health,44.99,GainPro
+P019,Chess Set,Toys,34.99,GameZone
+P020,Umbrella,Accessories,16.99,RainGuard

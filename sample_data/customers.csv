@@ -1,0 +1,26 @@
+customer_id,first_name,last_name,email,city,state,country,signup_date
+C001,Alice,Johnson,alice.johnson@email.com,New York,NY,USA,2022-03-15
+C002,Bob,Smith,bob.smith@email.com,Los Angeles,CA,USA,2021-07-22
+C003,Carol,Williams,carol.w@email.com,Chicago,IL,USA,2023-01-10
+C004,David,Brown,david.brown@email.com,Houston,TX,USA,2022-11-05
+C005,Eva,Martinez,eva.m@email.com,Phoenix,AZ,USA,2021-04-18
+C006,Frank,Davis,frank.d@email.com,Philadelphia,PA,USA,2023-06-30
+C007,Grace,Wilson,grace.w@email.com,San Antonio,TX,USA,2022-09-14
+C008,Henry,Moore,henry.m@email.com,San Diego,CA,USA,2021-12-03
+C009,Iris,Taylor,iris.t@email.com,Dallas,TX,USA,2023-02-27
+C010,James,Anderson,james.a@email.com,San Jose,CA,USA,2022-05-19
+C011,Karen,Thomas,karen.t@email.com,Austin,TX,USA,2021-08-08
+C012,Leo,Jackson,leo.j@email.com,Jacksonville,FL,USA,2023-04-12
+C013,Mia,White,mia.w@email.com,Columbus,OH,USA,2022-01-25
+C014,Noah,Harris,noah.h@email.com,Charlotte,NC,USA,2021-10-17
+C015,Olivia,Martin,olivia.m@email.com,Indianapolis,IN,USA,2023-07-04
+C016,Paul,Thompson,paul.t@email.com,San Francisco,CA,USA,2022-08-21
+C017,Quinn,Garcia,quinn.g@email.com,Seattle,WA,USA,2021-05-30
+C018,Rachel,Martinez,rachel.m@email.com,Denver,CO,USA,2023-03-16
+C019,Sam,Robinson,sam.r@email.com,Nashville,TN,USA,2022-06-11
+C020,Tina,Clark,tina.c@email.com,Oklahoma City,OK,USA,2021-11-29
+C021,Uma,Rodriguez,uma.r@email.com,El Paso,TX,USA,2023-05-22
+C022,Victor,Lewis,victor.l@email.com,Louisville,KY,USA,2022-02-14
+C023,Wendy,Lee,wendy.l@email.com,Portland,OR,USA,2021-09-06
+C024,Xander,Walker,xander.w@email.com,Las Vegas,NV,USA,2023-08-19
+C025,Yara,Hall,yara.h@email.com,Memphis,TN,USA,2022-04-03
